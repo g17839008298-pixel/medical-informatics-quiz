@@ -4,8 +4,16 @@
 
 ## 立即练习
 
-- [打开免登录网页版](https://medquiz-ve3uyjog.g17839008298.chatgpt.site/)
-- 离线时下载本仓库的 [index.html](./index.html)，用支持 JavaScript 的浏览器打开。若设备只能预览文件，请使用网页版。
+**[进入免登录刷题页](https://g17839008298-pixel.github.io/medical-informatics-quiz/)**
+
+用手机或平板扫描下方二维码即可打开。如果微信提示停止访问，请复制完整网址到 Safari、Chrome 或系统浏览器。
+
+https://g17839008298-pixel.github.io/medical-informatics-quiz/
+
+<img src="./quiz-qr.png" width="204" alt="医信刷题网页版二维码">
+
+- [下载离线单文件版](./offline.html)　打开文件页面后选择 Download raw file，下载后用支持 JavaScript 的浏览器打开。
+- [原网页版](https://medquiz-ve3uyjog.g17839008298.chatgpt.site/)　如需迁移以前的练习记录，请在原网址导出备份。
 
 | 题型 | 题量 | 作答方式 |
 | --- | ---: | --- |
@@ -23,4 +31,4 @@
 
 ## 文件
 
-网页样式、脚本、题库和图示均嵌入 index.html。无需安装依赖或启动后端。仓库不包含原始 PPT、Word、微信压缩包或个人作答记录。
+在线版 index.html 内含题库与解析，figures 目录中的图示按需加载。离线版 offline.html 内含全部图示。无需安装依赖或启动后端。仓库不包含原始 PPT、Word、微信压缩包或个人作答记录。
